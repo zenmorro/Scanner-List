@@ -3,8 +3,8 @@
 Auto-generated public threat-intelligence feed of IP addresses caught by a
 Node.js honeypot (SSH brute-force, scanner/recon paths, web-app probes).
 
-**Last updated:** 2026-12-03T04:00:02.130Z
-**Entries:** 3420
+**Last updated:** 2026-12-04T04:00:02.213Z
+**Entries:** 3438
 
 ## Files
 
